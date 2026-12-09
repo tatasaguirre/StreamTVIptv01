@@ -13,9 +13,64 @@ http://38.19.41.46:8081/DEPELICULA/index.m3u8
 #EXTVLCOPT:network-caching=1000 
 https://filmex-filmex-xumo.amagi.tv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="DePeliculaPlus.mx@SD",De Pelicula Plus (1080p)
+http://200.115.120.1:8000/play/ca030/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://imgur.com/9fAXnpA.png" tvg-id="FilmexClasico.mx" group-title="MXtv Cable",FilMex Clasico|HD
 #EXTVLCOPT:network-caching=1000 
 https://filmex-filmexclasico-xumo.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DePeliculaLatinAmerica.mx@SD",De Pelicula Latin America
+http://38.19.41.46:8081/DEPELICULA/index.m3u8
+
+#EXTINF:-1 tvg-id="CineLatino.mx@SD",CineLatino (720p)
+http://168.196.127.137:6001/play/a08o/index.m3u8
+
+#EXTINF:-1 tvg-id="ClaroCinema.mx@SD",Claro Cinema (1080p)
+http://45.171.64.30:6060/play/a039/index.m3u8
+
+#EXTINF:-1 tvg-id="Golden.mx@Panregional",Golden (1080p)
+http://181.224.200.5:2277/play/a0do/index.m3u8
+
+#EXTINF:-1 tvg-id="CineLatino.mx@SD",CineLatino (576p)
+http://200.115.96.61:9090/play/a0i5/index.m3u8
+
+#EXTINF:-1 tvg-id="Golden.mx@Panregional",Golden (720p)
+http://138.121.15.230:9002/GOLDEN/index.m3u8
+
+#EXTINF:-1 tvg-id="ClaroCinema.mx@SD",Claro Cinema (1080p)
+http://158.172.217.18:8000/play/a00d/index.m3u8
+
+#EXTINF:-1 tvg-id="ElChavoTV.mx@HD",El Chavo TV (720p)
+https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DistritoComedia.mx@SD",Distrito Comedia (1080p)
+http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
+
+#EXTINF:-1 tvg-id="EclipseTV.mx@SD",Eclipse TV (720p)
+https://vdo6.instainternet.com:3272/live/jobetalborezlive.m3u8
+
+
+
+
+#EXTINF:-1 tvg-id="Bandamax.mx@SD",Bandamax (1080p)
+https://streaming.onnethn.com/Bandamax/index.m3u8
+
+#EXTINF:-1 tvg-id="ConectaTV.mx@SD",Conecta TV (720p)
+https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
+
+#EXTINF:-1 tvg-id="GikTVMX.mx@SD",GikTVMX (720p)
+https://pistream.ddns.net/hls/stream.m3u8
+
+
+
+
+#EXTINF:-1 tvg-id="ClaroSports.mx@SD",Claro Sports (1080p)
+http://45.171.64.30:6060/play/a00w/index.m3u8
+
+
+
+
 
 
 #EXTINF:-1 tvg-logo="https://imgur.com/A8xC0HX.png" tvg-id="NRT.MX" group-title="MXtv Local",Channel 6.1 NRT-Mexico|Monclova MX
@@ -23,8 +78,7 @@ https://filmex-filmexclasico-xumo.amagi.tv/playlist.m3u8
 https://59e88b197fb16.streamlock.net:4443/live/canal4/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="Bandamax.mx@SD",Bandamax (1080p)
-https://streaming.onnethn.com/Bandamax/index.m3u8
+
 
 
 
@@ -47,6 +101,9 @@ https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist
 #EXTINF:-1 tvg-id="XHTTGTDT.mx@SD",Canal 10.1 |Chiapas MX
 https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CanalOnce.mx@HD",Canal 11.11 Once |CDMX MX
+https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://imgur.com/f3csYsN.png" tvg-id="telemax.mx" group-title="Mx",Canal 15.1 Telemax|SONORA MX
 #EXTVLCOPT:network-caching=1000 
 https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
@@ -66,8 +123,25 @@ https://s5.mexside.net:1936/envio2/envio2/playlist.m3u8
 #EXTVLCOPT:network-caching=1000 
 https://5ca9af4645e15.streamlock.net/zacatecas/videozacatecas/chunklist_w161197212.m3u8
 
+#EXTINF:-1 tvg-id="Canal26.mx@SD",Canal 26,1 |Aguascalientes MX
+https://5fe2654d6127d.streamlock.net/telemetrika3/_definst_/videotelemetrika3/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal33Tijuana.mx@SD",Canal 33.1 |Tijuana MX
+https://5f2c1b0d880e5.streamlock.net/canal33tijuana/videocanal33tijuana/playlist.m3u8
+
 #EXTINF:-1 tvg-id="ADN40.mx@SD",ADN 40 (720p)
 https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
+
+#EXTINF:-1 tvg-id="Canal44.mx@SD",Canal 44.1 |Chihuahua MX
+https://5e50264bd6766.streamlock.net/canal442/videocanal442/playlist.m3u8
+
+#EXTINF:-1 tvg-id="XHIJTDT.mx@SD",Canal 44.1 |Ciudad Juárez MX
+https://5e50264bd6766.streamlock.net/canal44/videocanal44/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CanaldelCongreso451.mx@SD",Canal 45.1 del Congreso 
+https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.1_kd5oiNTTWO0gEOFc431277834.m3u8
+
+
 
 
 #EXTINF:-1 tvg-id="AztecaUno.mx@Plus1",Azteca Uno +1 (720p)
@@ -92,9 +166,29 @@ https://5e50264bd6766.streamlock.net/mexiquense2/videomexiquense2/playlist.m3u8
 #EXTINF:-1 tvg-id="AntenaTV.mx@SD",Antena TV
 https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CBTVMichoacan.mx@SD",CB TV Michoacan (720p)
+https://5ca3e84a76d30.streamlock.net/cbtv/videoc3b3t3v3/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CreaLaTV.mx@SD",CreaLaTV (1080p)
+https://stream.crealatv.com/live.m3u8
+
+
+
+
+#EXTINF:-1 tvg-id="ExpresaTV.mx@SD",Expresa TV (720p)
+https://5ca9af4645e15.streamlock.net/teleradio/smil:teleradio.smil/playlist.m3u8
 
 
 USA: LOCAL News TV
+
+
+#EXTINF:-1 tvg-id="FOXCentral.mx@CostaRica",FOX Central (1080p)
+http://181.78.106.127:5000/play/a009/index.m3u8
+
+
+
+
+
 
 #EXTINF:-1 tvg-logo="https://imgur.com/x38vIV5.png" tvg-id="ABCNEWS.us" channel-id="ABCNEWS.usm" tvg-name="ABCNEWS.us"  channel-number="900" tvc-guide-stationid="" tvg-country="US" tvg-language="ENGLISH" group-title="USA NEWS TV" status="online",CINE SONY|HD 720p
 #EXTVLCOPT:network-caching=1000 
