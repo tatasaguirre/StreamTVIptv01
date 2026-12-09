@@ -23,9 +23,15 @@ https://filmex-filmexclasico-xumo.amagi.tv/playlist.m3u8
 https://59e88b197fb16.streamlock.net:4443/live/canal4/playlist.m3u8
 
 
+#EXTINF:-1 tvg-id="Bandamax.mx@SD",Bandamax (1080p)
+https://streaming.onnethn.com/Bandamax/index.m3u8
 
 
 
+
+
+#EXTINF:-1 tvg-id="Canal5TVCozumel.mx@SD",Canal 5.1 |Cozumel MX
+https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7ecgGIG.png" tvg-id="8NTV.mx@SD" group-title="Mx",Canal 8.1|8NTV
 #EXTVLCOPT:network-caching=1000 
@@ -35,9 +41,26 @@ https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
 #EXTVLCOPT:network-caching=1000 
 https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8
 
+#EXTINF:-1 tvg-id="Canal10Durango.mx@SD",Canal 10.1 |Durango MX
+https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8
+
+#EXTINF:-1 tvg-id="XHTTGTDT.mx@SD",Canal 10.1 |Chiapas MX
+https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://imgur.com/f3csYsN.png" tvg-id="telemax.mx" group-title="Mx",Canal 15.1 Telemax|SONORA MX
 #EXTVLCOPT:network-caching=1000 
 https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
+
+
+
+#EXTINF:-1 tvg-id="B15Fresnillo.mx@SD",Canal 15.1 B15|Fresnillo MX
+https://s5.mexside.net:1936/lsac/lsac/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ILCECanal15SummaSaberes.mx@SD",Canal 15.1 ILCE |SummaSabres MX
+https://live-ilce.ovp-vivaro.digital/ovp-origin-abr/ngrp:6359ef999f3fb_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="B15Zacatecas.mx@SD",Canal 15.1 B15|Zacatecas MX
+https://s5.mexside.net:1936/envio2/envio2/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/8bLriqg.png" tvg-id="XHZHZTDT.mx" group-title="Mx",Canal 24.1 Zizart|ZACATECAS MX 
 #EXTVLCOPT:network-caching=1000 
@@ -47,11 +70,27 @@ https://5ca9af4645e15.streamlock.net/zacatecas/videozacatecas/chunklist_w1611972
 https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
 
 
+#EXTINF:-1 tvg-id="AztecaUno.mx@Plus1",Azteca Uno +1 (720p)
+https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
+
+#EXTINF:-1 tvg-id="AzCorazon.mx@SD",Az Corazon
+http://200.115.120.1:8000/play/ca020/index.m3u8
+
+#EXTINF:-1 tvg-id="AztecaDeportesNetwork.mx@SD",Azteca Deportes Network (720p)
+https://live-manifest.production-public.tubi.io/live/6bf131c3-d664-424c-93c9-49188a788980/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AztecaInternacional.mx@SD",Azteca Internacional (1080p)
+https://azt-mun.otteravision.com/azt/mun/mun.m3u8
 
 
+#EXTINF:-1 tvg-id="AlcanceTV.mx@SD",Alcance TV 
+https://5bf8041cb3fed.streamlock.net/AlcanceTV/AlcanceTV/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AMXNoticias.mx@SD",AMX Noticias
+https://5e50264bd6766.streamlock.net/mexiquense2/videomexiquense2/playlist.m3u8
 
-
+#EXTINF:-1 tvg-id="AntenaTV.mx@SD",Antena TV
+https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8
 
 
 
