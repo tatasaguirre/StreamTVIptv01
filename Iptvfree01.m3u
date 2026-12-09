@@ -5,9 +5,20 @@
 #EXTM3U url-tvg=https://www.tdtchannels.com/epg/TV.xml.gz
 #EXTM3U url-tvg=https://www.tdtchannels.com/epg/TV.xml
 
-#EXTINF:-1  tvg-logo=https://imgur.com/1x5HFhI.png" tvg-id="DePeliculaLatinAmerica.mx@SD",De Pelicula Latin America (1080p)
+#EXTINF:-1  tvg-logo=https://imgur.com/1x5HFhI.png" tvg-id="DePeliculaLatinAmerica.mx@SD" group-title="MXtv Cable",De Pelicula Latin America (1080p)
 #EXTVLCOPT:network-caching=1000 
 http://38.19.41.46:8081/DEPELICULA/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/9fAXnpA.png" tvg-id="Filmex.mx" group-title="MXtv Cable",FilMex|HD
+#EXTVLCOPT:network-caching=1000 
+https://filmex-filmex-xumo.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/9fAXnpA.png" tvg-id="FilmexClasico.mx" group-title="MXtv Cable",FilMex Clasico|HD
+#EXTVLCOPT:network-caching=1000 
+https://filmex-filmexclasico-xumo.amagi.tv/playlist.m3u8
+
+
+
 
 
 
@@ -33,17 +44,10 @@ https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://imgur.com/xfleQMJ.png" tvg-id="Filmex.mx" channel-id="Filmex.mx" tvg-name="CineSony.us"  channel-number="501" tvc-guide-stationid="" tvg-country="LAT" tvg-language="SPANISH" group-title="LATINO TV" status="online",FilMex by XUMO|HD 720p
-#EXTVLCOPT:network-caching=1000 
-https://filmex-filmex-xumo.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/EgDbIoe.png" tvg-id="CineSony.us" channel-id="CineSony.us" tvg-name="Filmex.mx"  channel-number="502" tvc-guide-stationid="" tvg-country="LAT" tvg-language="SPANISH" group-title="LATINO TV" status="online",CINE SONY|HD 720p
-#EXTVLCOPT:network-caching=1000 
-https://cdn.klowdtv.net/803B48A/n1.klowdtv.net/live1/cine_720p/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/9fAXnpA.png" tvg-id="FilmexClasico.mx" channel-id="FilmexClasico.mx" tvg-name="FilmexClasico.mx"  channel-number="503" tvc-guide-stationid="" tvg-country="LAT" tvg-language="SPANISH" group-title="LATINO TV" status="online",FilMex Clasico|HD 720p
-#EXTVLCOPT:network-caching=1000 
-https://filmex-filmexclasico-xumo.amagi.tv/playlist.m3u8
+
+
 
 
 USA: LOCAL News TV
