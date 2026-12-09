@@ -5,7 +5,31 @@
 #EXTM3U url-tvg=https://www.tdtchannels.com/epg/TV.xml.gz
 #EXTM3U url-tvg=https://www.tdtchannels.com/epg/TV.xml
 
-LATAM: SPANISH Movies
+#EXTINF:-1  tvg-logo=https://imgur.com/1x5HFhI.png" tvg-id="DePeliculaLatinAmerica.mx@SD",De Pelicula Latin America (1080p)
+#EXTVLCOPT:network-caching=1000 
+http://38.19.41.46:8081/DEPELICULA/index.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7ecgGIG.png" tvg-id="8NTV.mx@SD" group-title="Mx",Canal 8.1|8NTV
+#EXTVLCOPT:network-caching=1000 
+https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/otSdOdq" tvg-id="XHUNESTDT.mx" group-title="Mx",Canal 8.1 Senal Espana|DURANGP MX 
+#EXTVLCOPT:network-caching=1000 
+https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/f3csYsN.png" tvg-id="telemax.mx" group-title="Mx",Canal 15.1 Telemax|SONORA MX
+#EXTVLCOPT:network-caching=1000 
+https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/8bLriqg.png" tvg-id="XHZHZTDT.mx" group-title="Mx",Canal 24.1 Zizart|ZACATECAS MX 
+#EXTVLCOPT:network-caching=1000 
+https://5ca9af4645e15.streamlock.net/zacatecas/videozacatecas/chunklist_w161197212.m3u8
+
+#EXTINF:-1 tvg-id="ADN40.mx@SD",ADN 40 (720p)
+https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
+
 
 
 
