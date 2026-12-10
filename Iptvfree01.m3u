@@ -32,6 +32,12 @@ http://181.224.200.5:2277/play/a0bd/index.m3u8
 #EXTINF:-1 tvg-id="ClaroCinema.mx@SD",Claro Cinema (1080p)
 http://45.171.64.30:6060/play/a039/index.m3u8
 
+#EXTINF:-1 tvg-id="DePeliculaLatinAmerica.mx@SD",De Pelicula Latin America (1080p)
+http://15.204.196.147:22880/RECEPCION-DPELICULA-LATAM-FHD/video.m3u8
+
+#EXTINF:-1 tvg-id="DePeliculaLatinAmerica.mx@SD",De Pelicula Latin America (720p)
+http://181.224.200.5:2277/play/a0d1/index.m3u8
+
 #EXTINF:-1 tvg-id="Golden.mx@Panregional",Golden (1080p)
 http://181.224.200.5:2277/play/a0do/index.m3u8
 
@@ -43,6 +49,17 @@ http://138.121.15.230:9002/GOLDEN/index.m3u8
 
 #EXTINF:-1 tvg-id="ClaroCinema.mx@SD",Claro Cinema (1080p)
 http://158.172.217.18:8000/play/a00d/index.m3u8
+
+#EXTINF:-1 tvg-id="MultiPremier.mx@SD",Canal MultiPremier
+http://168.196.127.137:6001/play/a08n/index.m3u8
+
+#EXTINF:-1 tvg-id="Panico.mx@SD",Panico (576p)
+http://181.78.8.199:8000/play/a0bt/index.m3u8
+
+#EXTINF:-1 tvg-id="PopcornCentral.mx@SD",Popcorn Central (1080p)
+https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
+
+
 
 #EXTINF:-1 tvg-id="ElChavoTV.mx@HD",El Chavo TV (720p)
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
@@ -85,7 +102,11 @@ https://59e88b197fb16.streamlock.net:4443/live/canal4/playlist.m3u8
 
 
 
+#EXTINF:-1 tvg-id="LasEstrellasLatinAmerica.mx@SD",Las Estrellas Latin America (1080p)
+http://15.204.246.24:8080/LasEstrellasHD/index.m3u8
 
+#EXTINF:-1 tvg-id="LasEstrellasLatinAmerica.mx@SD",Las Estrellas 
+http://190.93.224.42/CANAL-LAS-ESTRELLAS/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal5TVCozumel.mx@SD",Canal 5.1 |Cozumel MX
 https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8
@@ -94,12 +115,28 @@ https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8
 #EXTVLCOPT:network-caching=1000 
 https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="XHBZCTDT.mx@SD",IERTBCS Canal 8 La Paz
+https://s5.mexside.net:1936/xhbzc81/xhbzc81/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://imgur.com/otSdOdq" tvg-id="XHUNESTDT.mx" group-title="Mx",Canal 8.1 Senal Espana|DURANGP MX 
 #EXTVLCOPT:network-caching=1000 
 https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8
 
+#EXTINF:-1 tvg-id="IERTBCSCanal82.mx@SD",IERTBCS Canal 8.2 La Paz
+https://s5.mexside.net:1936/xhbzc82/xhbzc82/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NueveTV.mx@SD",Canal Nueve TV|San Luís Potosí
+https://5ca9af4645e15.streamlock.net/nuevetv/videonuevetv/.m3u8
+
+
 #EXTINF:-1 tvg-id="Canal10Durango.mx@SD",Canal 10.1 |Durango MX
 https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NayaritComunica.mx@SD",Canal 10.1 Comunica|Nayarit MX
+https://live.iplanay.gob.mx/hls/nayarittv.m3u8
+
+#EXTINF:-1 tvg-id="LoboTV.mx@SD",Lobo TV (720p)
+https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8
 
 #EXTINF:-1 tvg-id="XHTTGTDT.mx@SD",Canal 10.1 |Chiapas MX
 https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8
@@ -111,7 +148,8 @@ https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 #EXTVLCOPT:network-caching=1000 
 https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
 
-
+#EXTINF:-1 tvg-id="XHFGLTDT.mx@SD",Canal 15.1 Notigram TV|(XHFGL-TDT)
+https://stream.ontvmx.com/ontv/Wn3jgo4UYNSmwRDIev/playlist.m3u8
 
 #EXTINF:-1 tvg-id="B15Fresnillo.mx@SD",Canal 15.1 B15|Fresnillo MX
 https://s5.mexside.net:1936/lsac/lsac/playlist.m3u8
@@ -132,6 +170,9 @@ https://5fe2654d6127d.streamlock.net/telemetrika3/_definst_/videotelemetrika3/pl
 #EXTINF:-1 tvg-id="Canal33Tijuana.mx@SD",Canal 33.1 |Tijuana MX
 https://5f2c1b0d880e5.streamlock.net/canal33tijuana/videocanal33tijuana/playlist.m3u8
 
+#EXTINF:-1 tvg-id="MexiquenseTV.mx@SD",Canal 34.1 Mexiquense |CDMX MX
+https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/playlist.m3u8
+
 #EXTINF:-1 tvg-id="ADN40.mx@SD",ADN 40 (720p)
 https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
 
@@ -144,8 +185,18 @@ https://5e50264bd6766.streamlock.net/canal44/videocanal44/playlist.m3u8
 #EXTINF:-1 tvg-id="CanaldelCongreso451.mx@SD",Canal 45.1 del Congreso 
 https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.1_kd5oiNTTWO0gEOFc431277834.m3u8
 
+#EXTINF:-1 tvg-id="PSN.mx@SD",Canal 45.1 PSN | Tecate Mx
+https://srspsn.live/live/livestream.m3u8
+
+#EXTINF:-1 tvg-id="PSNCanal452.mx@SD",Canal PSN 45.2 | Tecate Mx
+https://srspsn2.live/live/livestream.m3u8
+
+#EXTINF:-1 tvg-id="RCGTV.mx@SD",RCG TV (1080p)
+https://video1.getstreamhosting.com:1936/8172/8172/playlist.m3u8
 
 
+#EXTINF:-1 tvg-id="JaliscoTV.mx@SD",Jalisco TV (720p)
+https://video0.rogohosting.com:19360/sisjalisciense/sisjalisciense.m3u8
 
 #EXTINF:-1 tvg-id="AztecaUno.mx@Plus1",Azteca Uno +1 (720p)
 https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
@@ -160,8 +211,15 @@ https://live-manifest.production-public.tubi.io/live/6bf131c3-d664-424c-93c9-491
 https://azt-mun.otteravision.com/azt/mun/mun.m3u8
 
 
+
+#EXTINF:-1 tvg-id="ImagenTV.mx@SD",Imagen TV (1080p)
+https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
+
 #EXTINF:-1 tvg-id="AlcanceTV.mx@SD",Alcance TV 
 https://5bf8041cb3fed.streamlock.net/AlcanceTV/AlcanceTV/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ITVDeportes.mx@SD",ITV Deportes (720p)
+https://thm-it-roku.otteravision.com/thm/it/it.m3u8
 
 #EXTINF:-1 tvg-id="AMXNoticias.mx@SD",AMX Noticias
 https://5e50264bd6766.streamlock.net/mexiquense2/videomexiquense2/playlist.m3u8
@@ -172,18 +230,25 @@ https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8
 #EXTINF:-1 tvg-id="CBTVMichoacan.mx@SD",CB TV Michoacan (720p)
 https://5ca3e84a76d30.streamlock.net/cbtv/videoc3b3t3v3/playlist.m3u8
 
+#EXTINF:-1 tvg-id="JusticiaTV.mx@SD",Justicia TV (720p)
+https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
+
 #EXTINF:-1 tvg-id="CreaLaTV.mx@SD",CreaLaTV (1080p)
 https://stream.crealatv.com/live.m3u8
-
-
-
 
 #EXTINF:-1 tvg-id="ExpresaTV.mx@SD",Expresa TV (720p)
 https://5ca9af4645e15.streamlock.net/teleradio/smil:teleradio.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="MariaVision.mx@SD",María Visión Mexico (360p) [Not 24/7]
+https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Mariavision/master.m3u8
+
+#EXTINF:-1 tvg-id="MonteMaria.mx@SD",Monte Maria (1080p)
+https://5ca9af4645e15.streamlock.net/montemaria/videomontemaria/playlist.m3u8
 
 USA: LOCAL News TV
 
+#EXTINF:-1 tvg-id="MC.mx@SD",MC (1080p)
+http://168.196.127.137:6001/play/a070/index.m3u8
 
 #EXTINF:-1 tvg-id="FOXCentral.mx@CostaRica",FOX Central (1080p)
 http://181.78.106.127:5000/play/a009/index.m3u8
@@ -193,9 +258,6 @@ http://181.78.106.127:5000/play/a009/index.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://imgur.com/x38vIV5.png" tvg-id="ABCNEWS.us" channel-id="ABCNEWS.usm" tvg-name="ABCNEWS.us"  channel-number="900" tvc-guide-stationid="" tvg-country="US" tvg-language="ENGLISH" group-title="USA NEWS TV" status="online",CINE SONY|HD 720p
-#EXTVLCOPT:network-caching=1000 
-https://abc-iview-mediapackagestreams-2.akamaized.net/out/v1/6e1cc6d25ec0480ea099a5399d73bc4b/index.m3u8
 
 
 
@@ -228,36 +290,6 @@ https://blacknewschannel-vizio.amagi.tv/playlist.m3u8
 
 
 
-
-
-ARGENTINA: TV LOCAL
-
-#EXTINF:-1 tvg-logo="https://imgur.com/aZOsprS.png" tvg-id="elNUEVE.com" channel-id="elnueve.com" tvg-name="elnueve"  channel-number="101" tvc-guide-stationid="" tvg-country="LAT" tvg-language="SPANISH" group-title="LATINO TV" status="online",elNueve|HD 720p
-#EXTVLCOPT:network-caching=1000 
-https://octubre-live.cdn.vustreams.com/live/channel09/live.isml/live.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgur.com/1v9PIDq.png" tvg-id="eltrece.com" channel-id="eltrece.com" tvg-name="eltrece"  channel-number="100" tvc-guide-stationid="" tvg-country="LAT" tvg-language="SPANISH" group-title="LATINO TV" status="online",elTrece|HD 720p
-#EXTVLCOPT:network-caching=1000 
-https://live-01-02-eltrece.vodgc.net/eltrecetv/index.m3u8
-
-COSTA RICA: TV LOCAL
-
-#EXTINF:-1 tvg-logo="https://imgur.com/nV2I8ud.png" tvg-id="CANAL8" channel-id="" tvg-name=""  channel-number="900" tvc-guide-stationid="" tvg-country="LAT" tvg-language="" group-title="LATAM TV" status="online",Canal 8|HD 720p
-#EXTVLCOPT:network-caching=1000 
-http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
-
-
-MEXICO: LOCAL TV
-
-
-
-
-
-TV WORLD: ANIMALES
-
-#EXTINF:-1 tvg-logo=".png" tvg-id="" channel-id="" tvg-name=""  channel-number="900" tvc-guide-stationid="" tvg-country="LAT" tvg-language="" group-title="ANIMAL TV" status="online",W24 Nacht Schiene|HD 720p
-#EXTVLCOPT:network-caching=1000 
-https://ms01.w24.at/W24/smil:liveevent.smil/playlist.m3u8
 
 
 
