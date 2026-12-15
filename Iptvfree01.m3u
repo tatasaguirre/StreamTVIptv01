@@ -94,8 +94,14 @@ https://ia800403.us.archive.org/6/items/pies-de-gato-hd/Pies%20de%20Gato%20HD.ia
 
 MUSIC: TV GLOBAL
 
+#EXTINF:-1 tvg-id="TeleHit.mx@SD",TeleHit (1080p)
+http://186.148.196.100:8000/play/a01s
+
 #EXTINF:-1 tvg-id="Bandamax.mx@SD",Bandamax|MEXICO
 https://streaming.onnethn.com/Bandamax/index.m3u8
+
+#EXTINF:-1 tvg-id="TelehitMusica.mx@SD",Telehit Musica
+http://190.61.55.34:2401/play/a06t/index.m3u8
 
 #EXTINF:-1 tvg-id="ConectaTV.mx@SD",Conecta TV|CHIHUAHUA MX
 https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
@@ -162,6 +168,10 @@ https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 #EXTINF:-1 tvg-id="LasEstrellasLatinAmerica.mx@SD",Las Estrellas 
 http://190.93.224.42/CANAL-LAS-ESTRELLAS/index.m3u8
 
+#EXTINF:-1 tvg-id="TeleYucatan.mx@SD",Canal 4.1|Tele Yucatan MX
+#EXTVLCOPT:http-referrer=https://www.teleyucatan.gob.mx/
+https://5ca3e84a76d30.streamlock.net/teleyucatan/videoteleyucatan/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Canal5TVCozumel.mx@SD",Canal 5.1 |Cozumel MX
 https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8
 
@@ -180,18 +190,24 @@ https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal8.cr" tvg-logo="https://i.imgur.com/nefPi2Y.png" group-title="TVGeneral",Canal 8.1|COSTARICA
 https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
 
-#EXTINF:-1 tvg-id="XHBZCTDT.mx@SD",IERTBCS Canal 8 La Paz
+#EXTINF:-1 tvg-id="XHBZCTDT.mx@SD",IERTBCS Canal 8.1|La Paz
 https://s5.mexside.net:1936/xhbzc81/xhbzc81/playlist.m3u8
+
+#EXTINF:-1 tvg-id="XHUNESTDT.mx@SD",Canal 8.1|Señal España (XHUNES-TDT)
+https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/otSdOdq" tvg-id="XHUNESTDT.mx" group-title="TVGeneral",Canal 8.1 Senal Espana|DURANGP MX 
 #EXTVLCOPT:network-caching=1000 
 https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8
 
-#EXTINF:-1 tvg-id="SIPSETVCUN81.mx" tvg-logo="https://i.imgur.com/uiTgClU.png" group-title="TVGeneral",Canal 8.1 |SIPSE TVCUN MX
+#EXTINF:-1 tvg-id="SIPSETVCUN81.mx@SD" tvg-logo="https://i.imgur.com/uiTgClU.png" group-title="TVGeneral",Canal 8.1|SIPSE TVCUN MX
 https://webprod.sipse.com.mx:8080/show/tvcun.m3u8
 
 #EXTINF:-1 tvg-id="RCGTV.mx@SD" group-title="TVGeneral",Canal 8.1|RCG TV
 https://video1.getstreamhosting.com:1936/8172/8172/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SIPSETV81.mx@SD",Canal 8.1|SIPSE TV MERIDA MX
+https://webprod.sipse.com.mx:8080/show/merida.m3u8
 
 EXTINF:-1 tvg-id="TVMarLaPaz.mx" tvg-logo="https://i.imgur.com/z9iVlMn.png" group-title="TVGeneral",Canal 8.2|TV Mar La Paz
 https://5fc584f3f19c9.streamlock.net/tvmarlapaz/smil:tvmarlapaz.smil/playlist.m3u8
@@ -228,11 +244,9 @@ https://5ca3e84a76d30.streamlock.net/gpacifico1/smil:gpculiacan.smil/playlist.m3
 #EXTINF:-1 tvg-id="XHGVTDT.mx@SD" tvg-logo="https://i.imgur.com/15kcNRb.png" group-title="TVGeneral",Canal 12.1|TVMÁS(XHGV-TDT)
 https://5ca9af4645e15.streamlock.net/rtv/videortv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="LoboTV.mx@SD",Lobo TV (720p)
-https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Panico.mx@SD",Panico (576p)
-http://181.78.8.199:8000/play/a0bt/index.m3u8
+#EXTINF:-1 tvg-id="TlaxcalaTV.mx@SD",Canal 10.1|Tlaxcala Televisión
+https://vid26.mega00.com/live/streams/qNmc7nulmq8zPYZE1582752735050.m3u
 
 #EXTINF:-1 tvg-id="XHTTGTDT.mx@SD",Canal 10.1|Chiapas MX
 https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8
@@ -240,12 +254,22 @@ https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalOnce.mx@HD",Canal 11.11 Once |CDMX MX
 https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 
+#EXTINF:-1 tvg-id="TeleUV.mx@SD",Canal 12.1|Tele UV Veracruz MX
+https://58fe359775f31.streamlock.net/tvuv/myStream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TeleplaySureste.mx@SD",Canal 13.1|Teleplay Sureste
+https://player.tvstream.mx/livestream/teleplay/livehd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TeleplaySureste.mx@SD",Canal 13.2|Teleplay Sureste
+https://player.tvstream.mx/livestream/teleplay/livesd/playlist.m3u8
+
 #EXTINF:-1 tvg-id="13T.cl@SD" tvg-logo="https://i.imgur.com/Agtfbfi.png" group-title="Series",Canal 13.1 Teleseries|CHILE
 https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/f3csYsN.png" tvg-id="telemax.mx" group-title="Mx",Canal 15.1 Telemax|SONORA MX
+#EXTINF:-1 tvg-logo="https://imgur.com/f3csYsN.png" tvg-id="telemax.mx" group-title="Mx",Canal 15.1|Telemax SONORA MX
 #EXTVLCOPT:network-caching=1000 
 https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
+
 
 #EXTINF:-1 tvg-id="XHFGLTDT.mx@SD",Canal 15.1 Notigram TV|(XHFGL-TDT)
 https://stream.ontvmx.com/ontv/Wn3jgo4UYNSmwRDIev/playlist.m3u8
@@ -262,18 +286,30 @@ https://live-ilce.ovp-vivaro.digital/ovp-origin-abr/ngrp:6359ef999f3fb_all/playl
 #EXTINF:-1 tvg-id="B15Zacatecas.mx@SD",Canal 15.1 B15|Zacatecas MX
 https://s5.mexside.net:1936/envio2/envio2/playlist.m3u8
 
+#EXTINF:-1 tvg-id="SistemaMichoacanodeTV.mx@SD",Canal 16.1|Sistema Michoacano de TV
+https://s5.mexside.net:1936/enlinea/enlinea/playlist.m3u8
+
 #EXTINF:-1 tvg-id="JaliscoTV.mx@SD",Canal 17.1 Jalisco TV
 https://video0.rogohosting.com:19360/sisjalisciense/sisjalisciense.m3u8
 
 #EXTINF:-1 tvg-id="JaliscoTV.mx@SD",Canal 17.2 Jalisco TV
 https://video0.rogohosting.com:19360/sisjalisciense/sisjalisciense.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/8bLriqg.png" tvg-id="XHZHZTDT.mx" group-title="Mx",Canal 24.1 Zizart|ZACATECAS MX 
+#EXTINF:-1 tvg-logo="https://imgur.com/8bLriqg.png" tvg-id="XHZHZTDT.mx" group-title="Mx",Canal 24.1|Zizart ZACATECAS MX 
 #EXTVLCOPT:network-caching=1000 
 https://5ca9af4645e15.streamlock.net/zacatecas/videozacatecas/chunklist_w161197212.m3u8
 
+#EXTINF:-1 tvg-logo="https://imgur.com/8bLriqg.png"  group-title="TVGeneral" tvg-id="XHZHZTDT.mx@SD",Canal 24.1|SIZART(XHZHZ-TDT)
+https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Canal26.mx@SD",Canal 26,1 |Aguascalientes MX
 https://5fe2654d6127d.streamlock.net/telemetrika3/_definst_/videotelemetrika3/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SICOMTelevision.mx@XHPBZCTDT", Canal 26.1|SET Televisión
+https://5d0d1d7a6be9e.streamlock.net/sicom/canal1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SICOMTelevision.mx@XHPBZCTDT",Canal 26.2|SET Televisión
+https://5d0d1d7a6be9e.streamlock.net/sicom/canal2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVCentro272HD.hn@SD" tvg-logo="https://i.imgur.com/Wo2scQf.jpg" group-title="Entretenimiento",CANAL 27.2|TV CentroHD
 https://cloud2.streaminglivehd.com:1936/8004/8004/playlist.m3u8
@@ -319,6 +355,11 @@ https://video1.getstreamhosting.com:1936/8172/8172/playlist.m3u8
 https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8
 
 
+#EXTINF:-1 tvg-id="LoboTV.mx@SD",Lobo TV (720p)
+https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Panico.mx@SD",Panico (576p)
+http://181.78.8.199:8000/play/a0bt/index.m3u8
 
 #EXTINF:-1 tvg-id="ElGourmet.ar@South" tvg-logo="https://i.imgur.com/ByMyRI9.png" group-title="COCINA;Cooking",El Gourmet South
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
@@ -410,6 +451,9 @@ https://5ca9af4645e15.streamlock.net/teleradio/smil:teleradio.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="JusticiaTV.mx@SD",Justicia TV (720p)
 https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TeleFormula.mx@SD",TeleFórmula (720p)
+https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
 
 #EXTINF:-1 tvg-id="LatinaClasicos.pe@SD" tvg-logo="https://i.imgur.com/q0dAWyj.png" group-title="Series",Latina Clasicos
 https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8
