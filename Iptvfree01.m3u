@@ -78,66 +78,6 @@ http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
 #EXTINF:-1 tvg-id="EclipseTV.mx@SD",Eclipse TV (720p)
 https://vdo6.instainternet.com:3272/live/jobetalborezlive.m3u8
 
-FOX: TV GLOBAL 
-
-#EXTINF:-1 tvg-name="Fox Weather" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Fox_Weather_logo.svg/500px-Fox_Weather_logo.svg.png" tvg-id="FoxWeather.us" tvg-chno="202" group-title="Weather",Fox Weather
-https://247wlive.foxweather.com/stream/index.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://imgur.com/VO9yQAg.png" tvg-id="" tvg-name="" group-title="Peliculas Mexicanas" ",Pies de Gato|1957 HD 720p
-#EXTVLCOPT:network-caching=1000 
-https://ia800403.us.archive.org/6/items/pies-de-gato-hd/Pies%20de%20Gato%20HD.ia.mp4
-
-
-
-
-MUSIC: TV GLOBAL
-
-#EXTINF:-1 tvg-id="TeleHit.mx@SD",TeleHit (1080p)
-http://186.148.196.100:8000/play/a01s
-
-#EXTINF:-1 tvg-id="Bandamax.mx@SD",Bandamax|MEXICO
-https://streaming.onnethn.com/Bandamax/index.m3u8
-
-#EXTINF:-1 tvg-id="TelehitMusica.mx@SD",Telehit Musica
-http://190.61.55.34:2401/play/a06t/index.m3u8
-
-#EXTINF:-1 tvg-id="ConectaTV.mx@SD",Conecta TV|CHIHUAHUA MX
-https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
-
-#EXTINF:-1 tvg-name="AlbKanale Music TV" tvg-logo="https://i.imgur.com/JdKxscs.png" tvg-id="AlbKanaleMusicTV.al" 
-tvg-country="AL" group-title="Albania MUSIC",AlbKanale Music TV Ⓢ
-https://albportal.net/albkanalemusic.m3u8
-
-
-#EXTINF:-1 tvg-id="GikTVMX.mx@SD",GikTVMX (720p)
-https://pistream.ddns.net/hls/stream.m3u8
-
-
-
-
-#EXTINF:-1 tvg-id="ClaroSports.mx@SD",Claro Sports (1080p)
-http://45.171.64.30:6060/play/a00w/index.m3u8
-
-
-
-DOCUMENTALS: TV GLOBAL
-
-#EXTINF:-1 tvg-name="France 24 Español" tvg-logo="https://i.imgur.com/61MSiq9.png" tvg-id="France24Espanol.fr" tvg-chno="101" group-title="News (ES)",France 24 Español
-https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
-
-#EXTINF:-1 tvg-name="DW Español" tvg-logo="https://i.imgur.com/A1xzjOI.png" tvg-id="DWEspanol.de" tvg-chno="102" group-title="News (ES)",DW Español Ⓢ
-#EXTVLCOPT:network-caching=1000 
-https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream04/streamPlaylist.m3u8
-
-#EXTINF:-1 tvg-name="RT Español" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/500px-Russia-today-logo.svg.png" tvg-id="RTenEspanol.ru" tvg-chno="103" group-title="News (ES)",RT Español Ⓖ
-https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8
-
-#EXTINF:-1 tvg-name="RTVE 24H" tvg-logo="https://i.imgur.com/WTDKOoM.png" tvg-id="rtve.es" tvg-chno="104" group-title="News (ES)",RTVE 24H
-https://ztnr.rtve.es/ztnr/1694255.m3u8
-
-
 LATAM: TV LOCAL
 
 #EXTINF:-1 tvg-id="EstrellaTV.us@SD" tvg-logo="https://i.imgur.com/IZxjnyp.png" group-title="General",CANAL 2 EstrellaTV|USA
@@ -171,6 +111,12 @@ http://190.93.224.42/CANAL-LAS-ESTRELLAS/index.m3u8
 #EXTINF:-1 tvg-id="TeleYucatan.mx@SD",Canal 4.1|Tele Yucatan MX
 #EXTVLCOPT:http-referrer=https://www.teleyucatan.gob.mx/
 https://5ca3e84a76d30.streamlock.net/teleyucatan/videoteleyucatan/playlist.m3u8
+
+HUA#EXTINF:-1 tvg-id="TVCuatro41.mx@SD",Canal 4.1|TV Cuatro XHLEG-TDT/ GUANAJUATO MX
+https://5f1af61612fb5.streamlock.net/tv4/tv4.smil/.m3u8
+
+#EXTINF:-1 tvg-id="TRCTV.mx@SD",Canal 4.1|TRC Televisión/CAMPECHE MX
+https://5fe2654d6127d.streamlock.net/trc/videotrc/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Canal5TVCozumel.mx@SD",Canal 5.1 |Cozumel MX
 https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8
@@ -228,6 +174,16 @@ https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist
 
 #EXTINF:-1 tvg-id="NayaritComunica.mx@SD",Canal 10.1 Comunica|Nayarit MX
 https://live.iplanay.gob.mx/hls/nayarittv.m3u8
+
+#EXTINF:-1 tvg-id="TVMarLosCabos.mx@SD",Canal 10.1|TV Mar Los Cabos
+https://5fc584f3f19c9.streamlock.net/tvmarloscabos/smil:tvmarloscabos.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVMarLaPaz.mx@SD",Canal 10.2|TV Mar La Paz
+https://5fc584f3f19c9.streamlock.net/tvmarlapaz/smil:tvmarlapaz.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVMarPuertoVallarta.mx@SD",Canal 10.2|TV Mar Puerto Vallarta
+https://5ca9af4645e15.streamlock.net/tvmarvallarta/videotvmarvallarta/playlist.m3u8
+
 
 #EXTINF:-1 tvg-id="MVS.mx@SD",Canal 10.1 MVS|CDMX
 https://stream-252390.castr.net/6900191ab6167d6d573a18ae/live_5b7e7bb0b6bf11f09ec4b3e7eb0c4d2a/index.fmp4.m3u8
@@ -302,7 +258,7 @@ https://5ca9af4645e15.streamlock.net/zacatecas/videozacatecas/chunklist_w1611972
 #EXTINF:-1 tvg-logo="https://imgur.com/8bLriqg.png"  group-title="TVGeneral" tvg-id="XHZHZTDT.mx@SD",Canal 24.1|SIZART(XHZHZ-TDT)
 https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Canal26.mx@SD",Canal 26,1 |Aguascalientes MX
+#EXTINF:-1 tvg-id="Canal26.mx@SD",Canal 26,1|Aguascalientes MX
 https://5fe2654d6127d.streamlock.net/telemetrika3/_definst_/videotelemetrika3/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SICOMTelevision.mx@XHPBZCTDT", Canal 26.1|SET Televisión
@@ -349,6 +305,9 @@ https://srspsn2.live/live/livestream.m3u8
 
 #EXTINF:-1 tvg-id="RCGTV.mx@SD",RCG TV (1080p)
 https://video1.getstreamhosting.com:1936/8172/8172/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TuristikTV.mx@SD",Turistik TV (720p)
+https://cdn1.cef-technology.com/stream_web/turistik/playlist.m3u8
 
 
 #EXTINF:-1 tvg-id="Latina.pe@SD" tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="General",Canal Latina|PERU
@@ -437,6 +396,9 @@ https://stream1.sersat.com/hls/argentinisima.m3u8
 #EXTINF:-1 tvg-id="JusticiaTV.mx@SD",Justicia TV (720p)
 https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
 
+#EXTINF:-1 tvg-id="TVMigrante.mx@SD",TV Migrante (720p)
+https://s5.mexside.net:1936/tvmigrante/tvmigrante/playlist.m3u8
+
 #EXTINF:-1 tvg-id="SuperCanal.pe" tvg-logo="https://i.imgur.com/eotfCMd.png" group-title="General",SuperCanal Yurimaguas|PERU
 https://live.obslivestream.com/supercanal/index.m3u8
 
@@ -460,6 +422,75 @@ https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3
 
 #EXTINF:-1 tvg-id="KanalDDrama.tr" tvg-logo="https://i.imgur.com/WIeZMKT.png" group-title="Entretenimiento",Kanal D Drama (1080p)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8
+
+
+
+
+
+
+
+
+FOX: TV GLOBAL 
+
+#EXTINF:-1 tvg-name="Fox Weather" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Fox_Weather_logo.svg/500px-Fox_Weather_logo.svg.png" tvg-id="FoxWeather.us" tvg-chno="202" group-title="Weather",Fox Weather
+https://247wlive.foxweather.com/stream/index.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://imgur.com/VO9yQAg.png" tvg-id="" tvg-name="" group-title="Peliculas Mexicanas" ",Pies de Gato|1957 HD 720p
+#EXTVLCOPT:network-caching=1000 
+https://ia800403.us.archive.org/6/items/pies-de-gato-hd/Pies%20de%20Gato%20HD.ia.mp4
+
+
+
+
+MUSIC: TV GLOBAL
+
+#EXTINF:-1 tvg-id="TeleHit.mx@SD",TeleHit (1080p)
+http://186.148.196.100:8000/play/a01s
+
+#EXTINF:-1 tvg-id="Bandamax.mx@SD",Bandamax|MEXICO
+https://streaming.onnethn.com/Bandamax/index.m3u8
+
+#EXTINF:-1 tvg-id="TelehitMusica.mx@SD",Telehit Musica
+http://190.61.55.34:2401/play/a06t/index.m3u8
+
+#EXTINF:-1 tvg-id="ConectaTV.mx@SD",Conecta TV|CHIHUAHUA MX
+https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
+
+#EXTINF:-1 tvg-name="AlbKanale Music TV" tvg-logo="https://i.imgur.com/JdKxscs.png" tvg-id="AlbKanaleMusicTV.al" 
+tvg-country="AL" group-title="Albania MUSIC",AlbKanale Music TV Ⓢ
+https://albportal.net/albkanalemusic.m3u8
+
+
+#EXTINF:-1 tvg-id="GikTVMX.mx@SD",GikTVMX (720p)
+https://pistream.ddns.net/hls/stream.m3u8
+
+
+
+
+#EXTINF:-1 tvg-id="ClaroSports.mx@SD",Claro Sports (1080p)
+http://45.171.64.30:6060/play/a00w/index.m3u8
+
+
+
+DOCUMENTALS: TV GLOBAL
+
+#EXTINF:-1 tvg-name="France 24 Español" tvg-logo="https://i.imgur.com/61MSiq9.png" tvg-id="France24Espanol.fr" tvg-chno="101" group-title="News (ES)",France 24 Español
+https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
+
+#EXTINF:-1 tvg-name="DW Español" tvg-logo="https://i.imgur.com/A1xzjOI.png" tvg-id="DWEspanol.de" tvg-chno="102" group-title="News (ES)",DW Español Ⓢ
+#EXTVLCOPT:network-caching=1000 
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream04/streamPlaylist.m3u8
+
+#EXTINF:-1 tvg-name="RT Español" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/500px-Russia-today-logo.svg.png" tvg-id="RTenEspanol.ru" tvg-chno="103" group-title="News (ES)",RT Español Ⓖ
+https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8
+
+#EXTINF:-1 tvg-name="RTVE 24H" tvg-logo="https://i.imgur.com/WTDKOoM.png" tvg-id="rtve.es" tvg-chno="104" group-title="News (ES)",RTVE 24H
+https://ztnr.rtve.es/ztnr/1694255.m3u8
+
+
+
 
 TELEMUNDO: TVonInternet
 
