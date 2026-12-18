@@ -5,11 +5,6 @@
 #EXTM3U url-tvg=https://www.tdtchannels.com/epg/TV.xml.gz
 #EXTM3U url-tvg=https://www.tdtchannels.com/epg/TV.xml
 
-
-
-
-
-
 #EXTINF:-1  tvg-logo=https://imgur.com/1x5HFhI.png" tvg-id="DePeliculaLatinAmerica.mx@SD" group-title="MXtv Cable",De Pelicula Latin America (1080p)
 #EXTVLCOPT:network-caching=1000 
 http://38.19.41.46:8081/DEPELICULA/index.m3u8
@@ -108,15 +103,20 @@ https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 #EXTINF:-1 tvg-id="LasEstrellasLatinAmerica.mx@SD",Las Estrellas 
 http://190.93.224.42/CANAL-LAS-ESTRELLAS/index.m3u8
 
+
 #EXTINF:-1 tvg-id="TeleYucatan.mx@SD",Canal 4.1|Tele Yucatan MX
 #EXTVLCOPT:http-referrer=https://www.teleyucatan.gob.mx/
 https://5ca3e84a76d30.streamlock.net/teleyucatan/videoteleyucatan/playlist.m3u8
 
-HUA#EXTINF:-1 tvg-id="TVCuatro41.mx@SD",Canal 4.1|TV Cuatro XHLEG-TDT/ GUANAJUATO MX
+HUA#EXTINF:-1 tvg-id="TVCuatro41.mx@SD",Canal 4.1|TV Cuatro XHLEG-TDT/GUANAJUATO MX
 https://5f1af61612fb5.streamlock.net/tv4/tv4.smil/.m3u8
 
-#EXTINF:-1 tvg-id="TRCTV.mx@SD",Canal 4.1|TRC Televisión/CAMPECHE MX
+#EXTINF:-1 tvg-id="TRCTV.mx@SD" tvg-logo="https://imgur.com/0QBI7a3.png" ,Canal 4.1|TRC Televisión/CAMPECHE MX
 https://5fe2654d6127d.streamlock.net/trc/videotrc/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVCuatro41.mx@SD",TV Cuatro 4.1
+https://5f1af61612fb5.streamlock.net/tv4/tv4.smil/.m3u8
+
 
 #EXTINF:-1 tvg-id="Canal5TVCozumel.mx@SD",Canal 5.1 |Cozumel MX
 https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8
@@ -157,6 +157,9 @@ https://webprod.sipse.com.mx:8080/show/merida.m3u8
 
 EXTINF:-1 tvg-id="TVMarLaPaz.mx" tvg-logo="https://i.imgur.com/z9iVlMn.png" group-title="TVGeneral",Canal 8.2|TV Mar La Paz
 https://5fc584f3f19c9.streamlock.net/tvmarlapaz/smil:tvmarlapaz.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVMarLosCabos.mx@SD" tvg-logo="https://i.imgur.com/z9iVlMn.png" group-title="TVGeneral",Canal 8.3|TV Mar Los Cabos
+https://5fc584f3f19c9.streamlock.net/tvmarloscabos/smil:tvmarloscabos.smil/playlist.m3u8
 
 
 #EXTINF:-1 tvg-id="IERTBCSCanal82.mx@SD",IERTBCS Canal 8.2 La Paz
