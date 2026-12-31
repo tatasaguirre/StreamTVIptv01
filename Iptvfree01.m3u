@@ -14,24 +14,6 @@
 
 
 
-
-#EXTINF:-1 tvg-id="IcrtvColima.mx@SD",ICRTV Colima (1080p)
-https://5fc584f3f19c9.streamlock.net/icrtvcolima/playlist.m3u8
-#EXTINF:-1 tvg-id="IcrtvColima.mx@SD",ICRTV Colima (1080p)
-https://5fc584f3f19c9.streamlock.net/icrtvcolima/videoicrtvcolima/chunklist_w1147322840.m3u8
-
-#EXTINF:-1 tvg-id="IERTBCSCanal82.mx@SD",IERTBCS Canal 8.2 La Paz (1080p) [Not 24/7]
-https://s5.mexside.net:1936/xhbzc82/xhbzc82/playlist.m3u8
-#EXTINF:-1 tvg-id="XHBZCTDT.mx@SD",IERTBCS Canal 8 La Paz (1080p) [Not 24/7]
-https://s5.mexside.net:1936/xhbzc81/xhbzc81/playlist.m3u8
-#EXTINF:-1 tvg-id="ImagenTV.mx@SD",Imagen TV (1080p)
-https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
-#EXTINF:-1 tvg-id="IngenioTV.mx@SD",Ingenio TV (720p) [Geo-blocked]
-https://aprende-usea.streaming.media.azure.net/9317ea3f-03a0-4266-9292-ac97a0e41c4d/output-20230609-123537-manifest.ism/manifest(format=m3u8-cmaf).m3u8
-#EXTINF:-1 tvg-id="ITVDeportes.mx@SD",ITV Deportes (720p)
-https://thm-it-roku.otteravision.com/thm/it/it.m3u8
-#EXTINF:-1 tvg-id="JaliscoTV.mx@SD",Jalisco TV (720p)
-https://video0.rogohosting.com:19360/sisjalisciense/sisjalisciense.m3u8
 #EXTINF:-1 tvg-id="JusticiaTV.mx@SD",Justicia TV (720p)
 https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
 #EXTINF:-1 tvg-id="LasEstrellas.mx@SD",Las Estrellas (1080p)
@@ -702,6 +684,13 @@ http://45.171.64.30:6060/play/a00w/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 
 
+////////////////////////////////////////////////////////////////////////////////
+
+#EXTINF:-1 tvg-id="ImagenTV.mx@SD",Imagen TV| XHRAE-TV
+https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
+
+#EXTINF:-1 tvg-id="ITVDeportes.mx@SD",ITV Deportes (720p)
+https://thm-it-roku.otteravision.com/thm/it/it.m3u8
 
 
 
@@ -817,6 +806,10 @@ https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
 
 #EXTINF:-1 tvg-id="XHBZCTDT.mx@SD",IERTBCS Canal 8.1|La Paz
 https://s5.mexside.net:1936/xhbzc81/xhbzc81/playlist.m3u8
+
+#EXTINF:-1 tvg-id="XHBZCTDT.mx@SD",IERTBCS Canal 8.2|La Paz
+https://s5.mexside.net:1936/xhbzc81/xhbzc81/playlist.m3u8
+https://s5.mexside.net:1936/xhbzc82/xhbzc82/playlist.m3u8
 
 #EXTINF:-1 tvg-id="XHUNESTDT.mx@SD",Canal 8.1|Señal España (XHUNES-TDT)
 https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8
@@ -937,6 +930,10 @@ https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8
 https://58fe359775f31.streamlock.net/tvuv/myStream/playlist.m3u8
 
 
+#EXTINF:-1 tvg-id="IcrtvColima.mx@SD",Canal 12.1|ICRTV Colima
+https://5fc584f3f19c9.streamlock.net/icrtvcolima/playlist.m3u8
+
+
 
 #EXTINF:-1 tvg-id="TeleplaySureste.mx@SD",Canal 13.1|Teleplay Sureste
 https://player.tvstream.mx/livestream/teleplay/livehd/playlist.m3u8
@@ -985,7 +982,7 @@ https://s5.mexside.net:1936/enlinea/enlinea/playlist.m3u8
 #EXTINF:-1 tvg-id="JaliscoTV.mx@SD",Canal 17.1 Jalisco TV
 https://video0.rogohosting.com:19360/sisjalisciense/sisjalisciense.m3u8
 
-#EXTINF:-1 tvg-id="JaliscoTV.mx@SD",Canal 17.2 Jalisco TV
+#EXTINF:-1 ttvg-logo="https://imgur.com/vgmgkHg.png" vg-id="JaliscoTV.mx@SD",Canal 17.2 Jalisco TV
 https://video0.rogohosting.com:19360/sisjalisciense/sisjalisciense.m3u8
 
 
