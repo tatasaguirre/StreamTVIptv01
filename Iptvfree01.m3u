@@ -1047,6 +1047,10 @@ https://5ca9af4645e15.streamlock.net/nuevetv/videonuevetv/.m3u8
 http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
 
 
+#EXTINF:-1 tvg-id="XHGVTDT.mx@SD" tvg-logo="https://i.imgur.com/15kcNRb.png" group-title="Undefined",Canal 9.2-XHGV-TDT|RTV Mexico
+https://5ca9af4645e15.streamlock.net/rtv/videortv/playlist.m3u8
+
+
 #EXTINF:-1 tvg-id="CaliforniaMediosTV.mx@SD" tvg-logo="https://i.imgur.com/IDvpRNI.png" group-title="TVGeneral",Canal 10.1|California Medios TV
 https://s5.mexside.net:1936/medios/medios/playlist.m3u8
 
@@ -1247,11 +1251,14 @@ https://5fc584f3f19c9.streamlock.net/canal22/videocanal22/playlist.m3u8
 https://s5.mexside.net:1936/tvmigrante/tvmigrante/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://imgur.com/8bLriqg.png" tvg-id="XHZHZTDT.mx" group-title="Mx",Canal 24.1|Zizart ZACATECAS MX 
+#EXTINF:-1 tvg-logo="https://imgur.com/8bLriqg.png" tvg-id="XHZHZTDT.mx" group-title="Mx",Canal 24.1|Zizart Zacatecas 
 #EXTVLCOPT:network-caching=1000 
 https://5ca9af4645e15.streamlock.net/zacatecas/videozacatecas/chunklist_w161197212.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/8bLriqg.png"  group-title="TVGeneral" tvg-id="XHZHZTDT.mx@SD",Canal 24.1|SIZART(XHZHZ-TDT)
+#EXTINF:-1 tvg-id="XHZHZTDT.mx@SD" tvg-logo="https://i.imgur.com/RxhABeK.png" group-title="TVGeneral",Canal 24.1-XHZHZ-TDT|SIZART Zacatecas
+https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8
+
+#EXTINF:-1 tvg-id="XHZHZTDT.mx@SD" tvg-logo="https://imgur.com/8bLriqg.png" group-title="TVGeneral",Canal 24.1-XHZHZ-TDT|SIZART Zacatecas
 https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8
 
 #EXTINF:-1 tvg-id="A24.ar@SD" tvg-logo="https://i.imgur.com/LnXQkIU.png" group-title="Noticias",Canal 24.2|A24 Argentina
@@ -1312,7 +1319,8 @@ https://streamyes.alsolnet.com/canal34hd/live/playlist.m3u8
 https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
 
 
-#EXTINF:-1 tvg-id="XHTTGTDT.mx" tvg-logo="https://i.imgur.com/dw6puHC.png" group-title="TVGeneral",Canal 44.1 XHTTG-TDT|Chiapas 
+
+#EXTINF:-1 tvg-id="XHTTGTDT.mx@SD" tvg-logo="https://i.imgur.com/dw6puHC.png" group-title="TVGeneral",Canal 44.1-XHTTG-TDT|Chiapas
 https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8
 
 
@@ -1324,7 +1332,7 @@ https://5e50264bd6766.streamlock.net/canal44/videocanal44/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-id="XHIJTDT.mx@SD" tvg-logo="https://i.imgur.com/oRudPXX.png" group-title="TVGeneral",Canal 44.1"XHIJTDT |Ciudad Juárez
+#EXTINF:-1 tvg-id="XHIJTDT.mx@SD" tvg-logo="https://i.imgur.com/oRudPXX.png" group-title="TVGeneral",Canal 44.1-XHIJTDT|Ciudad Juárez
 https://5e50264bd6766.streamlock.net/canal44/videocanal44/playlist.m3u8
 
 
