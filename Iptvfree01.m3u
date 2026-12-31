@@ -9,22 +9,7 @@
 
 
 
-#EXTINF:-1 tvg-id="XHFGLTDT.mx@SD",Notigram TV (XHFGL-TDT) (1080p)
-https://stream.ontvmx.com/ontv/Wn3jgo4UYNSmwRDIev/playlist.m3u8
-#EXTINF:-1 tvg-id="NueveTV.mx@SD",Nueve TV San Luís Potosí (720p)
-https://5ca9af4645e15.streamlock.net/nuevetv/videonuevetv/.m3u8
-#EXTINF:-1 tvg-id="Panico.mx@SD",Panico (576p)
-http://181.78.8.199:8000/play/a0bt/index.m3u8
-#EXTINF:-1 tvg-id="PopcornCentral.mx@SD",Popcorn Central (1080p)
-https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
-#EXTINF:-1 tvg-id="PresumiendoMexico.mx@SD",Presumiendo México (720p)
-https://60417ddeaf0d9.streamlock.net/telemetrika/smil:telemetrika.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="PSN.mx@SD",PSN (288p)
-https://srspsn.live/live/livestream.m3u8
-#EXTINF:-1 tvg-id="PSNCanal452.mx@SD",PSN Canal 45.2 (288p)
-https://srspsn2.live/live/livestream.m3u8
-#EXTINF:-1 tvg-id="RadioyTelevisionCrisoldelaAlegria.mx@SD",Radio y Televisión Crisol de la Alegría (1080p) [Not 24/7]
-https://omegaingenieria.com:19360/CRisolTVdigital-Live_abr/CRisolTVdigital-Live_abr.m3u8
+
 #EXTINF:-1 tvg-id="Radiotele.mx@SD",Radiotele Morelia (352p)
 http://linkrt.ddns.net:8080/hls/rtmorelia_MID.m3u8
 #EXTINF:-1 tvg-id="RalyTV.mx@SD",Raly TV (720p)
@@ -630,6 +615,9 @@ http://45.171.64.30:6060/play/a039/index.m3u8
 #EXTINF:-1 tvg-id="GoldenEdge.mx@Panregional",Golden Edge (1080p)
 http://181.224.200.5:2277/play/a0bd/index.m3u8
 
+#EXTINF:-1 tvg-id="PopcornCentral.mx@SD",Popcorn Central (1080p)
+https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
+
 #EXTINF:-1 tvg-id="DePeliculaPlus.mx@SD",De Pelicula Plus (1080p)
 http://200.115.120.1:8000/play/ca030/index.m3u8
 
@@ -824,7 +812,9 @@ https://5fc584f3f19c9.streamlock.net/tvmarloscabos/smil:tvmarloscabos.smil/playl
 #EXTINF:-1 tvg-id="IERTBCSCanal82.mx@SD",IERTBCS Canal 8.2 La Paz
 https://s5.mexside.net:1936/xhbzc82/xhbzc82/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NueveTV.mx@SD" tvg-logo="https://i.imgur.com/3fzB7zY.png" group-title="TVGeneral",Canal 9.1 NueveTV|San Luís Potosí
+
+
+#EXTINF:-1 tvg-id="NueveTV.mx@SD" tvg-logo="https://imgur.com/c6DkcMN.png" group-title="TVGeneral",Canal 9.1 NueveTV|San Luís Potosí
 https://5ca9af4645e15.streamlock.net/nuevetv/videonuevetv/.m3u8
 
 #EXTINF:-1 tvg-id="Canal9Resistencia.ar@SD" tvg-logo="https://i.imgur.com/xqgRFpC.png" group-title="General",Canal 9.1|Resistencia
@@ -935,21 +925,22 @@ https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWE
 
 
 /*++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-#EXTINF:-1 tvg-id="B15Fresnillo.mx@SD" group-title="TVGeneral",Canal 15.1 B15|Fresnillo MX
-https://s5.mexside.net:1936/lsac/lsac/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/f3csYsN.png" tvg-id="telemax.mx" group-title="TVGeneral",Canal 15.1|Telemax SONORA MX
 #EXTVLCOPT:network-caching=1000 
 https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
 
-#EXTINF:-1 tvg-id="B15Zacatecas.mx@SD",Canal 15.1 B15|Zacatecas MX
-https://s5.mexside.net:1936/envio2/envio2/playlist.m3u8
-
-#EXTINF:-1 tvg-id="XHFGLTDT.mx@SD",Canal 15.1 Notigram TV|(XHFGL-TDT)
+#EXTINF:-1 tvg-id="XHFGLTDT.mx@SD"tvg-logo="https://imgur.com/x9janDr.png" group-title="TVGeneral",Canal 15.1|Notigram TV|(XHFGL-TDT) Durango
 https://stream.ontvmx.com/ontv/Wn3jgo4UYNSmwRDIev/playlist.m3u8
 
 #EXTINF:-1 tvg-id="XEWHTDT.mx" tvg-logo="https://i.imgur.com/klhTyDU.png" group-title="TVGeneral",,Canal 15.2|Telemax|XEWH-TDT
 http://s5.mexside.net:1935/telemax/telemax/playlist.m3u8
+
+#EXTINF:-1 tvg-id="B15Fresnillo.mx@SD" group-title="TVGeneral",Canal 15.1 B15|Fresnillo MX
+https://s5.mexside.net:1936/lsac/lsac/playlist.m3u8
+
+#EXTINF:-1 tvg-id="B15Zacatecas.mx@SD",Canal 15.1 B15|Zacatecas MX
+https://s5.mexside.net:1936/envio2/envio2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ILCECanal15SummaSaberes.mx@SD" tvg-logo="https://i.imgur.com/r7czgOc.png" group-title="TVGeneral",Canal 15.1 ILCE |SummaSabres MX
 https://live-ilce.ovp-vivaro.digital/ovp-origin-abr/ngrp:6359ef999f3fb_all/playlist.m3u8
@@ -962,8 +953,12 @@ https://s5.mexside.net:1936/enlinea/enlinea/playlist.m3u8
 #EXTINF:-1 tvg-id="JaliscoTV.mx@SD",Canal 17.1 Jalisco TV
 https://video0.rogohosting.com:19360/sisjalisciense/sisjalisciense.m3u8
 
-#EXTINF:-1 ttvg-logo="https://imgur.com/vgmgkHg.png" vg-id="JaliscoTV.mx@SD",Canal 17.2 Jalisco TV
+#EXTINF:-1 tvg-logo="https://imgur.com/vgmgkHg.png" tvg-id="JaliscoTV.mx@SD",Canal 17.2 Jalisco TV
 https://video0.rogohosting.com:19360/sisjalisciense/sisjalisciense.m3u8
+
+
+#EXTINF:-1 tvg-id="Radiotele.mx@SD" tvg-logo="https://imgur.com/M5nQeds.png" group-title="TVGeneral" ,Canal 18.1|Radiotele Morelia (352p)
+http://linkrt.ddns.net:8080/hls/rtmorelia_MID.m3u8
 
 
 #EXTINF:-1 tvg-id="Canal22Nacional.mx@SD",Canal 22|Nacional
@@ -1054,11 +1049,13 @@ https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="CanaldelCongreso451.mx@SD",Canal 45.1 del Congreso 
 https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.1_kd5oiNTTWO0gEOFc431277834.m3u8
 
-#EXTINF:-1 tvg-id="PSN.mx@SD",Canal 45.1 PSN | Tecate Mx
+#EXTINF:-1 tvg-id="PSN.mx@SD" tvg-logo="https://imgur.com/Jq043G6.png" group-title="TVGeneral" ,Canal 45.1 PSN | Tijuana
 https://srspsn.live/live/livestream.m3u8
 
-#EXTINF:-1 tvg-id="PSNCanal452.mx@SD",Canal PSN 45.2 | Tecate Mx
+#EXTINF:-1 tvg-id="PSNCanal452.mx@SD" tvg-logo="https://imgur.com/MKQMADV.png" group-title="TVGeneral",Canal PSN 45.2 | San Diego
 https://srspsn2.live/live/livestream.m3u8
+
+
 
 #EXTINF:-1 tvg-id="RCGTV.mx@SD",RCG TV (1080p)
 https://video1.getstreamhosting.com:1936/8172/8172/playlist.m3u8
